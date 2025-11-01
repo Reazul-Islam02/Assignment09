@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import AOS from "aos";
 import "aos/dist/aos.css";
 import useDynamicTitle from "../hooks/useDynamicTitle";
-
+//Wishlist
 const Wishlist = () => {
   useDynamicTitle("Wishlist");
   const [toys, setToys] = useState([]);
