@@ -18,7 +18,7 @@ const ForgotPassword = () => {
       await sendPasswordResetEmail(auth, email);
       toast.success("Reset email sent! Check your inbox.");
 
-      // Wait for toast to show before redirect
+      
       setTimeout(() => {
         window.location.href = "https://mail.google.com";
       }, 2000);

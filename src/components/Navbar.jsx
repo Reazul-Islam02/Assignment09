@@ -11,7 +11,7 @@ const Navbar = () => {
 
   useEffect(() => {
     if (!auth) {
-      // If Firebase wasn't initialized, assume signed out
+      
       setUser(null);
       setLoading(false);
       return;
@@ -61,7 +61,7 @@ const Navbar = () => {
         </div>
         <Link to="/" className="text-2xl font-bold">
          <div className="ml-10"> ToyTopia</div>
-          {/* <span className="text-xs align-top ml-1">🧸</span> */}
+          
         </Link>
       </div>
       <div className="navbar-center hidden lg:flex">

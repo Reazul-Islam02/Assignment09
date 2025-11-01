@@ -16,7 +16,7 @@ import CommunityCorner from "./Pages/CommunityCorner";
 import NotFound from "./Pages/NotFound";
 import "react-toastify/dist/ReactToastify.css";
 
-// Loading component for Suspense fallback
+// Loading component
 const Loading = () => (
   <div className="min-h-screen flex items-center justify-center">
     <div className="loading loading-spinner loading-lg"></div>

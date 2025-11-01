@@ -5,7 +5,7 @@ import useDynamicTitle from "../hooks/useDynamicTitle";
 
 const CommunityCorner = () => {
   useDynamicTitle("Community Corner");
-  const [activeTab, setActiveTab] = useState("exchange"); // "exchange" or "reviews"
+  const [activeTab, setActiveTab] = useState("exchange"); // "reviews"
   const [exchangeListings] = useState([
     {
       id: 1,
@@ -57,7 +57,7 @@ const CommunityCorner = () => {
         Community Corner
       </h1>
 
-      {/* Tab Navigation */}
+      {/* Tab Nevigation */}
       <div className="tabs tabs-boxed justify-center mb-8 " data-aos="fade-up">
         <button
           className={`tab tab-lg ${activeTab === "exchange" ? "tab-active" : ""}`}
@@ -73,7 +73,7 @@ const CommunityCorner = () => {
         </button>
       </div>
 
-      {/* Exchange Listings */}
+      {/* Exchenge Listings */}
       {activeTab === "exchange" && (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6  ">
           {exchangeListings.map((listing) => (
@@ -108,7 +108,7 @@ const CommunityCorner = () => {
         </div>
       )}
 
-      {/* Community Reviews */}
+      {/* Community Raviews */}
       {activeTab === "reviews" && (
         <div className="space-y-6">
           {communityReviews.map((review) => (
